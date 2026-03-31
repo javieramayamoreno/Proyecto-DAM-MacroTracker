@@ -1,0 +1,44 @@
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    border-top: 1px solid #ddd;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 50px;
+    z-index: 1000;
+    overflow: hidden;
+  }
+  
+  .bottom-nav a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: #666;
+    font-weight: 500;
+    padding: 0.5rem 0;
+    white-space: nowrap;
+  }
+  
+  .bottom-nav a.active {
+    color: #2563eb;
+    font-weight: 700;
+  }
+  
+  .profile-link {
+    max-height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.85rem;
+    margin-left: 6px;
+  }
+  

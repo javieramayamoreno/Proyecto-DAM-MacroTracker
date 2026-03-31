@@ -1,0 +1,65 @@
+.ingredient-card {
+  border: 1px solid #e5e7eb;
+  padding: 1rem;
+  border-radius: 10px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ingredient-card:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.ingredient-card h3 {
+  font-size: 1.2rem;
+  margin: 0 0 0.25rem;
+  color: #2563eb;
+}
+
+.ingredient-card p {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.nutrient-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+
+.ingredient-actions {
+  margin-top: auto;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  width: 40px;
+}
+
+.edit-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+.delete-btn {
+  background-color: #dc2626;
+  color: white;
+}
+
+.edit-icon,
+.del-icon {
+  width: 100%;
+}

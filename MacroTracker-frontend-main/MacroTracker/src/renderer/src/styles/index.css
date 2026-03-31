@@ -1,0 +1,15 @@
+@font-face {
+    font-family: 'Rubik' ;
+    src: url(../assets/fonts/Rubik-Regular.ttf);
+}
+body {
+    font-family: 'Rubik', Arial, Helvetica, sans-serif;
+    background-image: url("../assets/images/wallpaper.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    /* background-color: #c5d2df; */
+    
+}
+
+
